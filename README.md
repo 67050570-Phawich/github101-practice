@@ -21,7 +21,7 @@ Repo นี้ใช้สำหรับสอบปฏิบัติ GitHub 1
 
 | Name | Team | Role | Evidence File | Issue Link |
 |---|---|---|---|---|
-| Phawich Sorkanchanachai | Team 07 | API/backend | [example evidence](docs/evidence/example-student.md) | - |
+| Phawich Sorkanchanachai | Team 07 | API/backend | [example evidence](docs/evidence/67050570-Phawich.md) | - |
 
 ---
 
